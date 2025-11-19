@@ -1,0 +1,5 @@
+{
+  "name": "NanoSketch AI",
+  "description": "A real-time AI sketch-to-image application powered by Gemini 2.5 Flash Image. Draw on the canvas or upload an image, provide a prompt, and see your creation come to life instantly.",
+  "requestFramePermissions": []
+}
